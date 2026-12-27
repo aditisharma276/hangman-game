@@ -2,7 +2,7 @@ print("------------WELCOME TO HANGMAN-------------\n")
 
 
 print("Guess the hidden word!\n")
-print("You have 5 incorrect gusses.\n")
+print("You have 5 incorrect guesses.\n")
 print("Choose a category and start playing!\n")
 
 
@@ -45,13 +45,13 @@ words = {
             
       },
        "sports":{
-             "badminton":"A racket sport played with a cock.",
+             "badminton":"A racket sport played with a shuttlecock.",
              "cricket":"A bat-and-ball game played between two teams.",
              "hockey":"A sport played with sticks and a ball."
        },
         "places":{
               "zanskar":"A remote valley in Ladakh.",
-              "Khimsar":"A desert village in Rajasthan.",
+              "khimsar":"A desert village in Rajasthan.",
               "gokarna":"A beach town in Karnataka."
         }
  }
